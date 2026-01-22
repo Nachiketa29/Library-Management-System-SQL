@@ -39,27 +39,3 @@ return_date date,
 foreign key (member_id) references members (member_id),
 foreign key (book_id) references books (book_id)
 );
-
--- (5) Insert Members Data
-
-INSERT INTO Members (name, email, join_date) VALUES
-('Amit Sharma', 'amit@gmail.com', '2024-01-10'),
-('Neha Verma', 'neha@gmail.com', '2024-02-15');
-
--- (6) Insert Categories
-
-INSERT INTO Categories (category_name) VALUES
-('Fiction'),
-('Technology');
-
--- (7) Insert Books
-
-INSERT INTO Books (title, author, category_id) VALUES
-('Harry Potter', 'J.K. Rowling', 1),
-('Learn SQL', 'John Smith', 2);
-
--- (8) Insert Borrow Records
-
-INSERT INTO Borrow (member_id, book_id, borrow_date, return_date) VALUES
-(1, 1, '2024-03-01', NULL),
-(2, 2, '2024-03-05', '2024-03-12');
